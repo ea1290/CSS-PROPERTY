@@ -1,0 +1,26 @@
+.hero-selection {
+    /* mengatur warna latar belakang */
+    background-color: #2c3e50;
+
+    /* mengatur warna teks secara global didalam div ini */
+    color:white;
+
+    /* memberi ruang agar teks tidak mepet ke pinggir */
+    padding: 50px;
+    text-align: center;
+}
+
+.judul-hero {
+    /* tipografi */
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 48px;
+    font-weight: 700; /*Tebal */
+    margin-bottom: 10px;
+}
+
+.sub-judul {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 300; /* tipis */
+    color : #bdc3c7; /* Warna abu - abu terang */
+}
